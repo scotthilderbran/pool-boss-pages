@@ -192,3 +192,16 @@ footer {
         padding: 2rem 0;
     }
 }
+/* Help on the homepage: plain inline links inside the text, not buttons */
+.help-section a,
+.help-section a:hover {
+    display: inline;
+    padding: 0;
+    background-color: transparent;
+    color: #007bff;
+    border-radius: 0;
+}
+
+.help-section a:hover {
+    text-decoration: underline;
+}
